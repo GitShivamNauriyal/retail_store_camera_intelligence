@@ -10,7 +10,7 @@ Retail Store Camera Intelligence is a high-performance, real-time computer visio
 
 ---
 
-## 🚀 Quick Start Guide
+## Quick Start Guide
 
 Follow these steps to deploy and evaluate the system locally.
 
